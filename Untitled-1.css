@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #de02de 0%, #0050f0 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    background: rgb(15, 231, 37);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    margin: 20px;
+}
+
+.sidebar {
+    width: 200px;
+    background: #fff200;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+}
+
+.gif-container {
+    margin: 10px 0;
+}
+
+.gif-container img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #667eea;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #a2ff00;
+    margin-bottom: 10px;
+    font-size: 2.5em;
+}
+
+.tagline {
+    color: #d309d6;
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.bio {
+    color: #227c70;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.games {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.game-tag {
+    background: #667eea;
+    color: rgb(249, 20, 20);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9em;
+}
+
+
+@media (max-width: 830x) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+        padding: 10px;
+    }
+    .gif-container {
+        margin: 0 5px;
+        width: 80px;
+    }
+    .main-content {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+}
